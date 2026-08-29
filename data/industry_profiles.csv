@@ -1,0 +1,81 @@
+industry_id,name,domain,technologies,collaboration_types,location
+I001,AgriTech Solutions,Agriculture,"IoT;Sensors;Precision Agriculture","Mentorship;Prototype;Deployment",Ranchi
+I002,GreenTech Innovations,Environment,"Waste Processing;IoT;Composting","Funding;Technology;Pilot",Dumka
+I003,HealthAI Startup,Healthcare,"AI;Machine Learning;Telemedicine","Mentorship;Prototype",Ranchi
+I004,SmartCity Technologies,Urban Development,"IoT;GIS;Smart Lighting","Technology;Deployment",Jamshedpur
+I005,EdTech Innovations,Education,"AI;E-Learning;LMS","Mentorship;Technology",Gumla
+I006,Jal Shakti Water Solutions,Water Quality,"Water Purification;RO;IoT Sensors","Prototype;Deployment;Technology",Ranchi
+I007,Green Earth Waste Management,Environment,"Waste Segregation;Biogas;Recycling","Funding;Pilot;Deployment",Dhanbad
+I008,Tata Steel CSR Wing,Manufacturing,"Steel;Automation;IoT","Funding;Infrastructure;Mentorship",Jamshedpur
+I009,SAIL Bokaro CSR,Manufacturing,"Metallurgy;Environment;Safety Systems","Funding;Technology;Training",Bokaro
+I010,Jharkhand State Livelihood Promotion Society,Social Welfare,"SHG Management;Microfinance;Skill Development","Funding;Training;Deployment",Ranchi
+I011,MediConnect Health,Healthcare,"Telemedicine Platform;Health Analytics;EHR","Technology;Pilot;Deployment",Ranchi
+I012,Kisan Mitra Agri Services,Agriculture,"Soil Testing;Crop Advisory;Mobile Apps","Technology;Training;Deployment",Hazaribagh
+I013,Gram Urja Renewables,Energy,"Solar PV;Mini Grid;Battery Storage","Prototype;Deployment;Funding",Ramgarh
+I014,DigiJharkhand IT Solutions,Digital Infrastructure,"Web Development;Mobile Apps;Cloud","Technology;Development;Training",Ranchi
+I015,Tribal Craft Cooperative,Employment,"E-Commerce;Digital Marketing;Design","Mentorship;Marketing;Platform",Ranchi
+I016,SafeMine Technologies,Mining,"IoT Sensors;Gas Detection;Safety Systems","Technology;Prototype;Pilot",Dhanbad
+I017,AquaFresh Water Tech,Water Quality,"Arsenic Removal;Fluoride Filter;Water Testing","Prototype;Deployment;Testing",Sahebganj
+I018,FarmFresh Cold Chain,Agriculture,"Cold Storage;Refrigeration;IoT Monitoring","Infrastructure;Technology;Pilot",Giridih
+I019,Drone Survey India,Agriculture,"Drone Technology;Aerial Mapping;Image Processing","Technology;Survey;Pilot",Ranchi
+I020,SolarGrid Jharkhand,Energy,"Solar Pump;Grid Integration;Power Electronics","Deployment;Funding;Technology",Jamshedpur
+I021,HerHealth Foundation,Healthcare,"Women Health;Nutrition;Community Health","Funding;Training;Mentorship",Palamu
+I022,SkillBridge Academy,Employment,"Vocational Training;Online Learning;Certification","Training;Platform;Mentorship",Deoghar
+I023,CleanAir Monitors,Environment,"Air Quality Sensors;IoT;Data Dashboard","Technology;Prototype;Monitoring",Bokaro
+I024,RuralConnect Telecom,Digital Infrastructure,"Network Infrastructure;WiFi;Fiber","Infrastructure;Deployment;Pilot",Jamshedpur
+I025,BioPest Organics,Agriculture,"Bio-pesticides;Organic Inputs;IPM","Technology;Training;Products",Hazaribagh
+I026,WildLife Watch NGO,Wildlife,"GPS Tracking;Camera Traps;AI Analytics","Technology;Research;Deployment",West Singhbhum
+I027,Bridge Safe Consultants,Rural Infrastructure,"Structural Analysis;Bridge Assessment;Safety","Assessment;Design;Consulting",Ranchi
+I028,Neer Foundation,Water Quality,"Rainwater Harvesting;Watershed;Community WASH","Funding;Training;Deployment",Koderma
+I029,Arogya Telemedicine,Healthcare,"Telemedicine;Remote Diagnostics;Mobile Health","Technology;Pilot;Training",Ranchi
+I030,Youth Employment Hub,Employment,"Skill Assessment;Job Matching;AI","Platform;Training;Mentorship",Jamshedpur
+I031,CCLA Climate Action,Environment,"Carbon Footprint;Climate Analytics;Sustainability","Research;Consulting;Technology",Dhanbad
+I032,Jharkhand Dairy Cooperative,Agriculture,"Dairy Processing;Quality Testing;Cold Chain","Infrastructure;Training;Marketing",Ranchi
+I033,Smart Road Solutions,Rural Infrastructure,"Road Monitoring;GIS;IoT Sensors","Technology;Assessment;Pilot",Jamshedpur
+I034,Rural BankTech,Digital Infrastructure,"Mobile Banking;Financial Literacy;UPI","Technology;Training;Deployment",Dumka
+I035,Sankalp Social Innovations,Social Welfare,"Community Development;Impact Assessment;SHG","Funding;Training;Mentorship",Ranchi
+I036,ThermalGuard Environment,Environment,"Emission Monitoring;Pollution Control;Filters","Technology;Assessment;Deployment",Bokaro
+I037,NutriKids Foundation,Healthcare,"Child Nutrition;Supplementary Food;Health Camps","Funding;Products;Distribution",Gumla
+I038,EcoForest Restoration,Environment,"Afforestation;Soil Conservation;Bio-fencing","Funding;Plantation;Training",Latehar
+I039,Jharkhand Tourism Tech,Culture,"Digital Tourism;AR/VR;Heritage Mapping","Technology;Content;Platform",Ranchi
+I040,CyberSafe Jharkhand,Digital Infrastructure,"Cybersecurity;Awareness;Fraud Prevention","Training;Technology;Assessment",Jamtara
+I041,AgriDrone Services,Agriculture,"Agricultural Drones;Crop Monitoring;Spraying","Technology;Service;Training",Ranchi
+I042,Waste2Energy Solutions,Environment,"Biomass;Gasification;Waste-to-Energy","Technology;Prototype;Pilot",Dhanbad
+I043,PathLab Mobile Diagnostics,Healthcare,"Portable Lab;Blood Testing;Mobile Diagnostics","Technology;Service;Pilot",Palamu
+I044,TrafficSmart Systems,Urban Infrastructure,"Traffic Sensors;AI;Signal Management","Technology;Deployment;Analytics",Jamshedpur
+I045,Silk Route Enterprises,Employment,"Tasar Silk;Processing;E-Commerce","Training;Marketing;Technology",Dumka
+I046,RainDrop Water Harvest,Water Quality,"Rooftop RWH;Check Dam;Percolation","Design;Construction;Training",Chatra
+I047,FloodWatch Analytics,Disaster Management,"Flood Prediction;IoT;Early Warning","Technology;Prototype;Pilot",Godda
+I048,TechForGood Foundation,Education,"STEM Education;Coding;Robotics Kits","Training;Products;Mentorship",Ranchi
+I049,Mineral Resources Consulting,Mining,"Mine Planning;EIA;Rehabilitation","Consulting;Assessment;Design",Dhanbad
+I050,She Leads Initiative,Social Welfare,"Women Safety;Self Defense;Legal Aid","Training;Awareness;Platform",Ranchi
+I051,Digital Land Records,Digital Infrastructure,"Blockchain;Land Registry;E-Governance","Technology;Development;Pilot",Ranchi
+I052,Poultry Pro Services,Agriculture,"Poultry Management;Vaccination;Feed Technology","Training;Products;Mentorship",Lohardaga
+I053,FireWatch Systems,Disaster Management,"Fire Detection;Drones;Alert Systems","Technology;Deployment;Monitoring",West Singhbhum
+I054,Bamboo Innovations,Employment,"Bamboo Products;Design;Processing","Training;Marketing;Products",Lohardaga
+I055,EVolution Motors,Urban Infrastructure,"Electric Vehicles;Charging Stations;Battery","Technology;Infrastructure;Pilot",Jamshedpur
+I056,Jharkhand GIS Services,Digital Infrastructure,"GIS Mapping;Remote Sensing;Spatial Analysis","Technology;Mapping;Analytics",Ranchi
+I057,Rural School Connect,Education,"Digital Classroom;Satellite Internet;Solar","Infrastructure;Deployment;Content",Simdega
+I058,Sickle Cell Foundation,Healthcare,"Genetic Testing;Treatment Support;Awareness","Testing;Funding;Research",West Singhbhum
+I059,Maize Processing Unit,Agriculture,"Maize Processing;Food Products;Packaging","Processing;Training;Marketing",Gumla
+I060,Jharkhand Innovation Hub,Employment,"Startup Incubation;Mentorship;Innovation","Funding;Mentorship;Infrastructure",Ranchi
+I061,Van Dhan Tribal Network,Employment,"NTFP Processing;Marketing;SHG","Training;Marketing;Platform",Khunti
+I062,SmartBridge Monitors,Rural Infrastructure,"Bridge Sensors;Structural Health;IoT","Technology;Monitoring;Assessment",Giridih
+I063,Anemia Free Mission,Healthcare,"Iron Supplements;Screening;Awareness","Products;Testing;Outreach",Garhwa
+I064,LandSlide Alert Systems,Disaster Management,"Geotechnical Sensors;Early Warning;IoT","Technology;Deployment;Monitoring",West Singhbhum
+I065,Organic Jharkhand,Agriculture,"Organic Certification;Marketing;Supply Chain","Certification;Marketing;Training",Koderma
+I066,SnakeBite Response Network,Healthcare,"Anti-venom Supply;First Aid;Awareness","Products;Training;Logistics",Simdega
+I067,Community Radio Jharkhand,Digital Infrastructure,"FM Broadcasting;Content Production;Community","Infrastructure;Training;Content",Khunti
+I068,Blue Economy Fisheries,Agriculture,"Fish Feed;Aquaculture;Cold Chain","Training;Products;Technology",West Singhbhum
+I069,Millet Mission Jharkhand,Agriculture,"Millet Processing;Nutrition;Marketing","Training;Processing;Marketing",Gumla
+I070,Solar School Project,Energy,"Solar Panels;LED;Battery","Deployment;Funding;Infrastructure",Simdega
+I071,Flood Relief Mapping,Disaster Management,"GIS;Drone;Disaster Response","Technology;Mapping;Response",Godda
+I072,Smart Agriculture Lab,Agriculture,"Precision Farming;AI;Data Analytics","Research;Technology;Pilot",Ranchi
+I073,Heritage Preservation Trust,Culture,"Conservation;Documentation;AR/VR","Funding;Technology;Research",Hazaribagh
+I074,Women Safety App,Social Welfare,"SOS App;GPS;Alert;Helpline","Technology;Deployment;Training",Ranchi
+I075,AntiVenom Logistics,Healthcare,"Cold Chain;Supply Chain;Logistics","Logistics;Products;Distribution",Simdega
+I076,Jharkhand Biogas Network,Energy,"Biogas Plants;Slurry;Installation","Installation;Training;Maintenance",Deoghar
+I077,Eye Care Mobile Unit,Healthcare,"Ophthalmology;Mobile Clinic;Equipment","Service;Equipment;Outreach",Godda
+I078,Digital Literacy Mission,Education,"Computer Training;Internet;Mobile Literacy","Training;Equipment;Content",Lohardaga
+I079,Road Safety Foundation,Rural Infrastructure,"Road Assessment;Sign;Speed Systems","Assessment;Infrastructure;Training",Giridih
+I080,Plasma Solutions Medical,Healthcare,"Blood Banking;Plasma;Storage","Equipment;Technology;Training",Godda

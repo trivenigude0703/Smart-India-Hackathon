@@ -1,0 +1,106 @@
+challenge_id,title,description,district,domain,severity,urgency,affected_population,status
+C001,Water shortage in village,Farmers do not have enough irrigation water during summer months leading to crop failure,Ranchi,Agriculture,High,High,1200,Submitted
+C002,Garbage collection problem,Garbage is not collected regularly in residential areas causing health hazards,Dumka,Environment,Medium,High,800,Submitted
+C003,Poor healthcare access,Villagers need to travel more than 50 km to reach the nearest hospital,Palamu,Healthcare,High,High,5000,Submitted
+C004,School dropout rate,Many tribal students are dropping out due to lack of resources and teachers,Gumla,Education,High,Medium,1500,Submitted
+C005,Street lighting issue,Several streets in the city do not have proper lighting causing safety concerns,Jamshedpur,Urban Infrastructure,Medium,Medium,700,Submitted
+C006,Contaminated drinking water,Arsenic and fluoride contamination found in tube well water sources,Sahebganj,Water Quality,High,High,3200,Submitted
+C007,Crop disease outbreak,Paddy crops affected by blast disease causing heavy losses to farmers,Hazaribagh,Agriculture,High,High,2800,Submitted
+C008,Malaria outbreak,Seasonal malaria cases rising due to stagnant water and poor sanitation,Simdega,Healthcare,High,High,4500,Submitted
+C009,Digital literacy gap,Most rural women lack basic digital skills needed for government scheme access,Lohardaga,Education,Medium,Medium,6000,Submitted
+C010,Soil erosion in farmlands,Heavy deforestation causing rapid soil erosion and reduced crop yield,Latehar,Agriculture,High,Medium,1800,Submitted
+C011,Unemployment among youth,Lack of vocational training centers leading to high youth unemployment,Deoghar,Employment,High,High,7500,Submitted
+C012,Flood damage to roads,Annual flooding damages roads and bridges cutting off remote villages,Godda,Disaster Management,High,High,4200,Submitted
+C013,Poor internet connectivity,Remote tribal villages have no internet or mobile connectivity,Khunti,Digital Infrastructure,Medium,High,3500,Submitted
+C014,Illegal mining pollution,Illegal stone crushing units polluting air and water in nearby villages,Pakur,Environment,High,High,2200,Submitted
+C015,Maternal mortality rate,Lack of trained midwives and emergency obstetric care in rural areas,Chatra,Healthcare,High,High,1800,Submitted
+C016,Forest fire management,Frequent forest fires destroying biodiversity and tribal livelihoods,West Singhbhum,Environment,High,Medium,5500,Submitted
+C017,Lack of cold storage,Farmers unable to store perishable vegetables leading to post-harvest losses,Giridih,Agriculture,High,Medium,3800,Submitted
+C018,Water logging in city,Poor drainage system causing severe water logging during monsoon season,Dhanbad,Urban Infrastructure,Medium,High,6500,Submitted
+C019,Anemia in children,High prevalence of anemia among children under 5 in tribal areas,Garhwa,Healthcare,High,High,4000,Submitted
+C020,Road connectivity to villages,Over 200 villages have no all-weather road connectivity,Jamtara,Rural Infrastructure,High,High,12000,Submitted
+C021,Groundwater depletion,Over-extraction of groundwater for agriculture causing water table decline,Bokaro,Water Quality,High,High,8000,Submitted
+C022,Silicosis in mine workers,Workers in stone mines developing silicosis due to lack of safety equipment,Koderma,Healthcare,High,High,1500,Submitted
+C023,Elephant-human conflict,Wild elephants destroying crops and houses in forest-fringe villages,Seraikela-Kharsawan,Wildlife,High,High,2400,Submitted
+C024,Child labor in brick kilns,Children working in brick kilns instead of attending school,East Singhbhum,Social Welfare,High,High,900,Submitted
+C025,Lack of public transport,No reliable public transport system connecting rural areas to district HQ,Ramgarh,Rural Infrastructure,Medium,High,15000,Submitted
+C026,Pollution from thermal plants,Thermal power plant emissions causing respiratory diseases in nearby areas,Bokaro,Environment,High,High,7000,Submitted
+C027,Handloom weaver distress,Traditional handloom weavers losing livelihood due to machine competition,Dumka,Employment,Medium,Medium,1200,Submitted
+C028,Drought-prone farming,Lack of rainwater harvesting systems in drought-prone districts,Palamu,Agriculture,High,High,9000,Submitted
+C029,Unsafe school buildings,Many government school buildings are structurally unsafe and need repair,Gumla,Education,High,Medium,3500,Submitted
+C030,Mental health services gap,No mental health professionals available in most district hospitals,Ranchi,Healthcare,High,Medium,50000,Submitted
+C031,Open defecation problem,Despite Swachh Bharat many households still practice open defecation,Sahebganj,Sanitation,Medium,High,5000,Submitted
+C032,Snake bite fatalities,High number of snake bite deaths due to lack of anti-venom availability,Simdega,Healthcare,High,High,800,Submitted
+C033,Deforestation for charcoal,Illegal charcoal production destroying sal forests in tribal areas,Latehar,Environment,High,Medium,3000,Submitted
+C034,Disabled persons accessibility,Public buildings and roads lack ramps and accessibility features,Jamshedpur,Social Welfare,Medium,Medium,2500,Submitted
+C035,Crop insurance awareness,Farmers unaware of government crop insurance schemes leading to no coverage,Hazaribagh,Agriculture,Medium,Medium,6000,Submitted
+C036,Illegal sand mining,Unregulated sand mining from riverbeds causing ecological damage,Chatra,Environment,High,High,3200,Submitted
+C037,Lack of skill development,No ITI or skill development center in the block for technical training,Lohardaga,Employment,High,Medium,4500,Submitted
+C038,Power outages in rural areas,Frequent and prolonged power cuts affecting livelihood and education,Godda,Energy,Medium,High,8000,Submitted
+C039,Tuberculosis detection,Low TB detection rate due to inadequate screening facilities,Deoghar,Healthcare,High,High,2000,Submitted
+C040,Bridge collapse risk,Several old bridges in critical condition posing collapse risk,Giridih,Rural Infrastructure,High,High,6000,Submitted
+C041,Naxal-affected road safety,Roads in Naxal-affected areas lack police patrols and safety measures,Latehar,Security,High,High,10000,Submitted
+C042,Fishery pond contamination,Ponds used for fishery contaminated by industrial effluents,Dhanbad,Agriculture,High,Medium,1500,Submitted
+C043,Poor quality mid-day meals,Students complaining about poor quality of mid-day meals in government schools,Pakur,Education,Medium,High,8000,Submitted
+C044,Domestic violence reporting,Lack of awareness and reporting mechanisms for domestic violence cases,Khunti,Social Welfare,High,Medium,3000,Submitted
+C045,Sickle cell disease prevalence,High prevalence of sickle cell disease in tribal populations,West Singhbhum,Healthcare,High,High,5000,Submitted
+C046,Rainwater harvesting need,No systematic rainwater harvesting despite water scarcity problems,Koderma,Water Quality,Medium,Medium,7000,Submitted
+C047,Market access for farmers,Farmers unable to sell produce directly losing income to middlemen,Ramgarh,Agriculture,High,Medium,4500,Submitted
+C048,Women safety in public transport,Women facing harassment in shared transport especially at night,Ranchi,Social Welfare,High,High,25000,Submitted
+C049,Air quality monitoring,No air quality monitoring stations in most industrial districts,Bokaro,Environment,Medium,Medium,50000,Submitted
+C050,Tribal language preservation,Tribal languages like Ho Santali and Mundari facing extinction risk,Seraikela-Kharsawan,Culture,Medium,Low,15000,Submitted
+C051,Irrigation canal repair,Old irrigation canals broken and non-functional wasting water,Ranchi,Agriculture,High,High,3500,Submitted
+C052,Waste management in markets,Daily vegetable markets generate huge waste with no processing system,Dumka,Environment,Medium,High,4000,Submitted
+C053,Telemedicine need,Remote villages need telemedicine facility to connect with specialists,Palamu,Healthcare,High,High,8000,Submitted
+C054,Girls education dropout,Girls dropping out after Class 8 due to distance and safety concerns,Gumla,Education,High,High,2500,Submitted
+C055,Traffic congestion problem,Unplanned urbanization causing severe traffic jams in city center,Jamshedpur,Urban Infrastructure,Medium,Medium,100000,Submitted
+C056,Fluoride in groundwater,High fluoride content in groundwater causing dental and skeletal fluorosis,Sahebganj,Water Quality,High,High,6000,Submitted
+C057,Pest attack on wheat crop,Wheat crops under severe pest attack reducing farmer income,Hazaribagh,Agriculture,High,High,2000,Submitted
+C058,COVID long-term effects,Recovered COVID patients experiencing long-term health complications,Ranchi,Healthcare,Medium,Medium,3000,Submitted
+C059,E-waste management,Growing electronic waste from cities not being processed safely,Dhanbad,Environment,Medium,Medium,15000,Submitted
+C060,Village road potholes,Potholes on village roads causing accidents and vehicle damage,Giridih,Rural Infrastructure,Medium,High,5000,Submitted
+C061,Drought early warning,No early warning system for drought leading to crop losses,Palamu,Agriculture,High,High,12000,Submitted
+C062,Hospital bed shortage,District hospital running at 200% capacity with severe bed shortage,Deoghar,Healthcare,High,High,30000,Submitted
+C063,Solar energy for schools,Schools without electricity need solar panels for digital learning,Simdega,Energy,Medium,Medium,4000,Submitted
+C064,Mushroom cultivation training,Tribal women want mushroom cultivation training for livelihood,Khunti,Employment,Medium,Low,800,Submitted
+C065,River pollution monitoring,Industrial waste being dumped into Subarnarekha river without treatment,East Singhbhum,Environment,High,High,25000,Submitted
+C066,Digital payment awareness,Shopkeepers and vendors unaware of digital payment methods,Jamtara,Digital Infrastructure,Low,Low,5000,Submitted
+C067,Bamboo craft marketing,Bamboo artisans unable to market products beyond local area,Lohardaga,Employment,Medium,Medium,600,Submitted
+C068,Landslide risk areas,Hilly terrain villages at risk of landslides during heavy rains,West Singhbhum,Disaster Management,High,High,2000,Submitted
+C069,Vaccine storage cold chain,Vaccine cold chain breaks in remote areas due to power issues,Garhwa,Healthcare,High,High,10000,Submitted
+C070,Pond revival for irrigation,Traditional ponds dried up need revival for irrigation and fishing,Chatra,Agriculture,Medium,Medium,3000,Submitted
+C071,Youth drug addiction,Rising substance abuse among youth in mining towns,Bokaro,Healthcare,High,High,5000,Submitted
+C072,Stray animal menace,Stray cattle and dogs creating problems in urban and semi-urban areas,Ramgarh,Urban Infrastructure,Medium,Medium,8000,Submitted
+C073,Organic farming awareness,Farmers using excessive pesticides unaware of organic methods,Koderma,Agriculture,Medium,Medium,4000,Submitted
+C074,Special education needs,No facilities for children with special needs in government schools,Seraikela-Kharsawan,Education,High,Medium,1200,Submitted
+C075,Industrial effluent treatment,Small industries discharging untreated waste into water bodies,Jamshedpur,Environment,High,High,15000,Submitted
+C076,Blood bank shortage,Only one blood bank serving entire district leading to emergency deaths,Godda,Healthcare,High,High,20000,Submitted
+C077,Crop diversification support,Farmers growing only rice need support for crop diversification,Dumka,Agriculture,Medium,Medium,5000,Submitted
+C078,Cybercrime awareness,Residents falling victim to phishing and online fraud schemes,Jamtara,Digital Infrastructure,High,High,10000,Submitted
+C079,Pedestrian safety,No footpaths or pedestrian crossings on major roads,Dhanbad,Urban Infrastructure,Medium,High,30000,Submitted
+C080,Vermicompost production,Need training and support for large-scale vermicompost production,Hazaribagh,Agriculture,Low,Low,2000,Submitted
+C081,Arsenic water treatment,Arsenic contamination in drinking water sources needs treatment plants,Sahebganj,Water Quality,High,High,8000,Submitted
+C082,Mobile health clinics,Need mobile health clinics for villages without any health facility,Latehar,Healthcare,High,High,12000,Submitted
+C083,Solar pump for irrigation,Farmers need solar-powered water pumps to replace diesel pumps,Ranchi,Agriculture,Medium,Medium,3000,Submitted
+C084,Toilet construction quality,Toilets built under government scheme are of poor quality and unused,Gumla,Sanitation,Medium,Medium,4000,Submitted
+C085,Weather forecast access,Farmers cannot access timely weather forecasts for farming decisions,Palamu,Agriculture,Medium,High,7000,Submitted
+C086,Heritage site conservation,Historical and cultural heritage sites neglected and deteriorating,Hazaribagh,Culture,Medium,Low,5000,Submitted
+C087,Plastic waste in rivers,Plastic waste accumulating in river systems harming aquatic life,East Singhbhum,Environment,High,Medium,20000,Submitted
+C088,Brick kiln air pollution,Brick kilns emitting toxic smoke affecting nearby residential areas,Giridih,Environment,High,High,6000,Submitted
+C089,Nutrition for pregnant women,Pregnant women in tribal areas not receiving adequate nutrition,Simdega,Healthcare,High,High,3000,Submitted
+C090,Bus shelter construction,No bus shelters at stops exposing commuters to sun and rain,Ramgarh,Urban Infrastructure,Low,Low,10000,Submitted
+C091,Drip irrigation adoption,Farmers wasting water through flood irrigation need drip systems,Koderma,Agriculture,Medium,Medium,4000,Submitted
+C092,Eye care camp need,High prevalence of cataracts and eye diseases in elderly population,Godda,Healthcare,Medium,Medium,5000,Submitted
+C093,Poultry farming support,Rural families want poultry farming support for additional income,Lohardaga,Agriculture,Low,Low,1500,Submitted
+C094,Fire station coverage,Many blocks do not have fire stations causing delayed response,Chatra,Disaster Management,High,Medium,25000,Submitted
+C095,Biogas plant promotion,Animal waste not utilized for biogas despite large cattle population,Deoghar,Energy,Medium,Low,3000,Submitted
+C096,Land record digitization,Land records still on paper causing disputes and corruption,Pakur,Digital Infrastructure,High,Medium,40000,Submitted
+C097,Aquaculture development,Potential for fish farming in reservoirs remains unexploited,West Singhbhum,Agriculture,Medium,Low,2000,Submitted
+C098,Railway crossing safety,Unmanned railway crossings causing frequent accidents,Bokaro,Rural Infrastructure,High,High,15000,Submitted
+C099,Silk production support,Traditional tasar silk producers need modern reeling technology,Dumka,Employment,Medium,Medium,1000,Submitted
+C100,Community radio need,Need community radio stations for local language information sharing,Khunti,Digital Infrastructure,Medium,Low,8000,Submitted
+C101,Dairy cooperative formation,Individual dairy farmers need cooperative structure for better prices,Ranchi,Agriculture,Medium,Medium,2000,Submitted
+C102,Malnutrition in children,Severe acute malnutrition prevalent among tribal children under 3,Gumla,Healthcare,High,High,4000,Submitted
+C103,Electric vehicle charging,No EV charging infrastructure in city discouraging adoption,Jamshedpur,Urban Infrastructure,Low,Low,5000,Submitted
+C104,Vocational training for women,Rural women need tailoring and handicraft training for income,Sahebganj,Employment,Medium,Medium,3000,Submitted
+C105,Mining area rehabilitation,Abandoned mine sites need environmental rehabilitation and restoration,Dhanbad,Environment,High,Medium,10000,Submitted
